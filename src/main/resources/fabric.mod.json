@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "donationalert",
+  "version": "${version}",
+  "name": "Donation Alert",
+  "description": "A client-side cinematic donation alert mod for Minecraft 26.2.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.donationalert.DonationAlertClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
